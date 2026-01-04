@@ -1,0 +1,29 @@
+
+/*Footer de la tabla*/
+.v-data-table-footer{
+    color: rgb(var(--v-theme-primary)) !important;
+    font-size:large;
+}
+
+/*botones de paginacion*/
+.v-data-table-footer .v-btn{
+    background-color: rgb(var(--v-theme-accent)) !important;
+    color: white !important;
+    font-weight: bolder !important;
+    font-size:large;
+}
+
+.v-data-table-footer button[aria-current="true"]{
+    background-color: rgb(var(--v-theme-secondary)) !important;
+    color: white !important;
+    font-weight: bolder !important;
+    font-size:x-large;
+}
+
+
+.v-data-table-footer .v-input__control{
+    background-color: rgb(var(--v-theme-accent)) !important;
+    color: white;
+    font-weight: bolder;
+    border-radius: 5lvh;
+}
